@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://58rvhrb06sr2"]
+
+[ext_resource type="Texture2D" uid="uid://buhb1d18oir77" path="res://Hearts/Heart.png" id="1_ahhtf"]
+[ext_resource type="Script" uid="uid://dkyv8f4ilhma1" path="res://scripts/hud.gd" id="1_oo0fn"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1737290407]
+script = ExtResource("1_oo0fn")
+
+[node name="Hearts" type="HBoxContainer" parent="." unique_id=1748075457]
+offset_left = 21.0
+offset_top = 21.0
+offset_right = 62.0
+offset_bottom = 31.0
+scale = Vector2(4, 4)
+
+[node name="Heart1" type="TextureRect" parent="Hearts" unique_id=1923631472]
+layout_mode = 2
+texture = ExtResource("1_ahhtf")
+stretch_mode = 2
+
+[node name="Heart2" type="TextureRect" parent="Hearts" unique_id=281591965]
+layout_mode = 2
+texture = ExtResource("1_ahhtf")
+stretch_mode = 2
+
+[node name="Heart3" type="TextureRect" parent="Hearts" unique_id=1499472592]
+layout_mode = 2
+texture = ExtResource("1_ahhtf")
+stretch_mode = 2
+
+[node name="Score" type="HBoxContainer" parent="." unique_id=980219669]
+offset_left = 20.0
+offset_top = 69.0
+offset_right = 60.0
+offset_bottom = 100.0
+scale = Vector2(2, 2)
+
+[node name="ScoreLabel" type="Label" parent="Score" unique_id=1853586516]
+layout_mode = 2
+text = "Score"

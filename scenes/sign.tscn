@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dnec2d5m1aer4"]
+
+[ext_resource type="Texture2D" uid="uid://dhh628o0oi588" path="res://assets/Other/Sign.png" id="1_kd50q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ge2pc"]
+size = Vector2(22, 15)
+
+[node name="Sign" type="Area2D" unique_id=1953725715]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1050926036]
+texture = ExtResource("1_kd50q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=896629667]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_ge2pc")

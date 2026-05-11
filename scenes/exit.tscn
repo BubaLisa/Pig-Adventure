@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://d4he1iuyukx2l"]
+
+[ext_resource type="Texture2D" uid="uid://dw0t04xi6ewog" path="res://assets/Sprites Kings and Pigs/11-Door/Idle.png" id="1_l0aq0"]
+[ext_resource type="Script" uid="uid://ceb7qbuul1s42" path="res://scripts/exit.gd" id="1_uyw7u"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_uyw7u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_l0aq0")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l5n14"]
+size = Vector2(42, 47)
+
+[node name="Exit" type="Area2D" unique_id=1124755189]
+position = Vector2(-2, 0)
+collision_mask = 2
+script = ExtResource("1_uyw7u")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1492063597]
+position = Vector2(0, -28)
+sprite_frames = SubResource("SpriteFrames_uyw7u")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1479712641]
+position = Vector2(0, -24.5)
+shape = SubResource("RectangleShape2D_l5n14")

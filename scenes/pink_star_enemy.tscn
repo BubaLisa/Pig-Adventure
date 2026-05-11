@@ -1,0 +1,162 @@
+[gd_scene format=3 uid="uid://c3psecn5e6que"]
+
+[ext_resource type="Script" uid="uid://7vfyk8fr1bw5" path="res://scripts/pink_star_enemy.gd" id="1_16swg"]
+[ext_resource type="Texture2D" uid="uid://1r6v8e5xpc6n" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 01.png" id="1_dolqd"]
+[ext_resource type="Texture2D" uid="uid://c6u1682eom6p8" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 02.png" id="2_16swg"]
+[ext_resource type="Texture2D" uid="uid://bx1qpw02v8e4p" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/08-Hit/Hit 01.png" id="2_hkhoo"]
+[ext_resource type="Texture2D" uid="uid://cgx6roriyrle6" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 03.png" id="3_oc4sa"]
+[ext_resource type="Texture2D" uid="uid://b8hytdoy1u71u" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/08-Hit/Hit 02.png" id="3_rwlh3"]
+[ext_resource type="Texture2D" uid="uid://d1wv4hf2oprng" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 04.png" id="4_h3rfx"]
+[ext_resource type="Texture2D" uid="uid://u3lhsklwqp3p" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/08-Hit/Hit 03.png" id="4_xpxoq"]
+[ext_resource type="Texture2D" uid="uid://jcjokaype85y" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 05.png" id="5_e668x"]
+[ext_resource type="Texture2D" uid="uid://cd5bpnhxogkwo" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/08-Hit/Hit 04.png" id="5_jvnsg"]
+[ext_resource type="Texture2D" uid="uid://bf8qnxhb77qt2" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 06.png" id="6_hkhoo"]
+[ext_resource type="Texture2D" uid="uid://cdi5rclx8au16" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 07.png" id="7_rwlh3"]
+[ext_resource type="Texture2D" uid="uid://d1ad0ia4ie8th" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/01-Idle/Idle 08.png" id="8_xpxoq"]
+[ext_resource type="Texture2D" uid="uid://8y216kaf8jnt" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/03-Jump/Jump 01.png" id="9_jvnsg"]
+[ext_resource type="Texture2D" uid="uid://crm15lpx7po63" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/03-Jump/Jump 02.png" id="10_jd1d2"]
+[ext_resource type="Texture2D" uid="uid://cy6u64g7r5scg" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/03-Jump/Jump 03.png" id="11_0tpyw"]
+[ext_resource type="Texture2D" uid="uid://dwg5oenevwvmu" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/02-Run/Run 01.png" id="12_nphix"]
+[ext_resource type="Texture2D" uid="uid://bdbdf1jtckd32" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/02-Run/Run 02.png" id="13_we6x5"]
+[ext_resource type="Texture2D" uid="uid://bigfdwsgdn0iw" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/02-Run/Run 03.png" id="14_s5oua"]
+[ext_resource type="Texture2D" uid="uid://fy4ms1gbdfdj" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/02-Run/Run 04.png" id="15_ywwyi"]
+[ext_resource type="Texture2D" uid="uid://codjhnxkbp4ij" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/02-Run/Run 05.png" id="16_4l47c"]
+[ext_resource type="Texture2D" uid="uid://4g051minuuph" path="res://assets/Treasure Hunters/The Crusty Crew/Sprites/Pink Star/02-Run/Run 06.png" id="17_5ovi8"]
+[ext_resource type="PackedScene" uid="uid://b5aj6ul6yi1dm" path="res://scenes/killzone.tscn" id="18_qxhnu"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lpxgs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_hkhoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_rwlh3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_xpxoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jvnsg")
+}],
+"loop": false,
+"name": &"death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dolqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_16swg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_oc4sa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_h3rfx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e668x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hkhoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_rwlh3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xpxoq")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_jvnsg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_jd1d2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_0tpyw")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_nphix")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_we6x5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_s5oua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ywwyi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_4l47c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_5ovi8")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8jgwg"]
+radius = 8.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oc4sa"]
+size = Vector2(14, 3.375)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_16swg"]
+size = Vector2(18, 12)
+
+[node name="PinkStarEnemy" type="RigidBody2D" unique_id=467219942]
+visibility_layer = 3
+script = ExtResource("1_16swg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1757437510]
+sprite_frames = SubResource("SpriteFrames_lpxgs")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1906091869]
+position = Vector2(0, 6)
+shape = SubResource("CircleShape2D_8jgwg")
+
+[node name="HitBox" type="Area2D" parent="." unique_id=1616224638]
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=1610180892]
+visibility_layer = 3
+position = Vector2(0, -0.3125)
+shape = SubResource("RectangleShape2D_oc4sa")
+
+[node name="Killzone" parent="." unique_id=1760503951 instance=ExtResource("18_qxhnu")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1151446046]
+position = Vector2(0, 7)
+shape = SubResource("RectangleShape2D_16swg")
+
+[node name="RayCastRight" type="RayCast2D" parent="." unique_id=665249267]
+position = Vector2(0, 5)
+target_position = Vector2(11, 0)
+
+[node name="RayCastLeft" type="RayCast2D" parent="." unique_id=63106039]
+position = Vector2(0, 5)
+target_position = Vector2(-11, 0)
+
+[node name="RayCastEmptySpace" type="RayCast2D" parent="." unique_id=353112065]
+position = Vector2(-11, 2)
+target_position = Vector2(0, 20)
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="HitBox" to="." method="_on_hit_box_body_entered"]
